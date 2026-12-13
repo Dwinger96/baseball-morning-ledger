@@ -1,8 +1,8 @@
 window.ledgerEdition = {
   "source": "mlb-stats-api",
-  "generatedAt": "2026-12-12T03:27:26.769Z",
-  "date": "2026-12-10",
-  "slateDate": "2026-12-11",
+  "generatedAt": "2026-12-13T01:12:34.878Z",
+  "date": "2026-12-11",
+  "slateDate": "2026-12-12",
   "gameOfDay": null,
   "games": [],
   "todaySlate": [],
